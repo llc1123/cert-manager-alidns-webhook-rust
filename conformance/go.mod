@@ -6,7 +6,7 @@ require (
 	github.com/alibabacloud-go/openapi-util v0.1.2
 	github.com/alibabacloud-go/tea v1.5.4
 	github.com/cert-manager/cert-manager v1.22.0
-	github.com/miekg/dns v1.1.74
+	github.com/miekg/dns v1.1.75
 	k8s.io/apiextensions-apiserver v0.38.0
 	k8s.io/apimachinery v0.38.0
 	k8s.io/client-go v0.38.0
